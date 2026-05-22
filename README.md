@@ -1,5 +1,9 @@
 # Ólivora — Premium Olive Oil Store
 
+![Ólivora Landing Page](public/imglanding.png)
+
+![Ólivora Story & Comparison Section](public/olivoraimg.png)
+
 A fully interactive single-product e-commerce storefront for **Ólivora Extra Virgin Olive Oil**, built with React 19, TypeScript, Tailwind CSS v4, and Vite.
 
 ## Overview
