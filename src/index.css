@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,300;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* Olive palette */
+  --color-olive-100: #e8ede5;
+  --color-olive-200: #c9d6c4;
+  --color-olive-300: #a5be9d;
+  --color-olive-400: #7da074;
+  --color-olive-500: #5e8555;
+  --color-olive-600: #4a6b43;
+  --color-olive-700: #3a5434;
+  --color-olive-800: #2a3d26;
+  --color-olive-900: #1b2819;
+  --color-olive-950: #0e150d;
+
+  /* Cream palette */
+  --color-cream-50:  #faf8f3;
+  --color-cream-100: #f4f0e6;
+  --color-cream-200: #e8dfcc;
+  --color-cream-300: #d9ccb0;
+
+  /* Gold */
+  --color-gold:     #c9a84c;
+  --color-gold-500: #b8952e;
+
+  /* Fonts */
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans:  'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+/* Fix: make #root full-width for this app */
+#root {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  text-align: left;
+  border: none;
+  min-height: 100vh;
+  display: block;
+}
+
+body {
+  margin: 0;
+  background: #faf8f3;
+}
+
+/* ── Spin slow ── */
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.animate-spin-slow { animation: spin-slow 12s linear infinite; }
+
+/* ── Scroll-reveal keyframes ── */
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(44px); }
+  to   { opacity: 1; transform: translateY(0);    }
+}
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes fade-left {
+  from { opacity: 0; transform: translateX(-44px); }
+  to   { opacity: 1; transform: translateX(0);     }
+}
+@keyframes fade-right {
+  from { opacity: 0; transform: translateX(44px); }
+  to   { opacity: 1; transform: translateX(0);    }
+}
+@keyframes scale-in {
+  from { opacity: 0; transform: scale(0.90); }
+  to   { opacity: 1; transform: scale(1);    }
+}
+@keyframes slide-down {
+  from { opacity: 0; transform: translateY(-24px); }
+  to   { opacity: 1; transform: translateY(0);     }
+}
+
+/* ── Ambient ── */
+@keyframes float-y {
+  0%, 100% { transform: translateY(0);     }
+  50%       { transform: translateY(-14px); }
+}
+@keyframes counter-ping {
+  0%   { transform: scale(1);    }
+  50%  { transform: scale(1.06); }
+  100% { transform: scale(1);    }
+}
+
+/* ── Animation utility classes (fill: both → handles pre-delay hidden state) ── */
+.anim-fade-up    { animation: fade-up    0.75s cubic-bezier(0.16,1,0.3,1) both; }
+.anim-fade-in    { animation: fade-in    0.75s cubic-bezier(0.16,1,0.3,1) both; }
+.anim-fade-left  { animation: fade-left  0.75s cubic-bezier(0.16,1,0.3,1) both; }
+.anim-fade-right { animation: fade-right 0.75s cubic-bezier(0.16,1,0.3,1) both; }
+.anim-scale-in   { animation: scale-in   0.75s cubic-bezier(0.16,1,0.3,1) both; }
+.anim-slide-down { animation: slide-down 0.6s  cubic-bezier(0.16,1,0.3,1) both; }
+.anim-float      { animation: float-y    4s    ease-in-out infinite; }
+
+/* ── Delay steps ── */
+.anim-d-100 { animation-delay: 100ms; }
+.anim-d-200 { animation-delay: 200ms; }
+.anim-d-300 { animation-delay: 300ms; }
+.anim-d-400 { animation-delay: 400ms; }
+.anim-d-500 { animation-delay: 500ms; }
+.anim-d-600 { animation-delay: 600ms; }
+.anim-d-700 { animation-delay: 700ms; }
